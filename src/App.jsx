@@ -1,0 +1,35 @@
+import { LINKS } from './data.js';
+import Cursor from './components/Cursor.jsx';
+import Orb from './components/Orb.jsx';
+import Hero from './components/Hero.jsx';
+import About from './components/About.jsx';
+import WhatIDo from './components/WhatIDo.jsx';
+import Experience from './components/Experience.jsx';
+import Work from './components/Work.jsx';
+import TechBalls from './components/TechBalls.jsx';
+import Contact from './components/Contact.jsx';
+
+const GH = 'M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z';
+
+export default function App() {
+  return (
+    <>
+      <Cursor />
+      <Orb />
+      <header className="top">
+        <a className="logo" href="#top">Maham</a>
+        <nav aria-label="Sections">
+          <a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div className="side">
+        <a href={LINKS.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d={GH} /></svg></a>
+        <a href={LINKS.freelancer} target="_blank" rel="noopener noreferrer" aria-label="Freelancer"><svg viewBox="0 0 24 24"><path d="M3 3h18v4H8v4h10v4H8v6H3z" /></svg></a>
+      </div>
+      <main id="top">
+        <Hero /><About /><WhatIDo /><Experience /><Work /><TechBalls /><Contact />
+      </main>
+      <footer>© 2026 Maham</footer>
+    </>
+  );
+}
